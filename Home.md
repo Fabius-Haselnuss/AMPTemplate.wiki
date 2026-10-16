@@ -16,9 +16,9 @@ Die Templates ermöglichen es, dedizierte Spielserver über AMP zu installieren,
 
 **Life is Feudal: Your Own**
 
-- [[Installation und Voraussetzungen](https://chatgpt.com/c/Life-is-Feudal-Your-Own-DE)](Life-is-Feudal-Your-Own-DE)
-- [[Datenbankeinrichtung](https://chatgpt.com/c/Life-is-Feudal-Datenbank-DE)](Life-is-Feudal-Datenbank-DE)
-- [[Fehlerbehebung](https://chatgpt.com/c/Life-is-Feudal-Fehlerbehebung-DE)](Life-is-Feudal-Fehlerbehebung-DE)
+- [[Installation und Voraussetzungen](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Your-Own-DE)](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Your-Own-DE)
+- [[Datenbankeinrichtung](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Datenbank-DE)](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Datenbank-DE)
+- [[Fehlerbehebung](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Fehlerbehebung-DE)](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Fehlerbehebung-DE)
 
 Weitere Templates und Anleitungen werden bei Bedarf ergänzt.
 
@@ -34,9 +34,9 @@ These templates allow you to install, configure, and manage dedicated game serve
 
 **Life is Feudal: Your Own**
 
-- [[Installation and Requirements](https://chatgpt.com/c/Life-is-Feudal-Your-Own-EN)](Life-is-Feudal-Your-Own-EN)
-- [[Database Setup](https://chatgpt.com/c/Life-is-Feudal-Database-EN)](Life-is-Feudal-Database-EN)
-- [[Troubleshooting](https://chatgpt.com/c/Life-is-Feudal-Troubleshooting-EN)](Life-is-Feudal-Troubleshooting-EN)
+- [[Installation and Requirements](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Your-Own-EN)](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Your-Own-EN)
+- [[Database Setup](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Database-EN)](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Database-EN)
+- [[Troubleshooting](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Troubleshooting-EN)](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Life-is-Feudal-Troubleshooting-EN)
 
 Additional templates and guides may be added in the future.
 
