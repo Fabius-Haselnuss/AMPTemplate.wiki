@@ -8,10 +8,9 @@ Bitte wähle deine Sprache.
 
 ---
 
-### DE · Deutsch
 
-[**Zur deutschen Dokumentation →**](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Deutsch)
+---
 
-### EN · English
+### [DE · Deutsch](Deutsch)
 
-[**Go to English documentation →**](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/English)
+### [EN · English](English)
