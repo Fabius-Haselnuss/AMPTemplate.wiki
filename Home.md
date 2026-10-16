@@ -15,7 +15,3 @@ Bitte wähle deine Sprache.
 ### EN · English
 
 [**Go to English documentation →**](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/English)
-
----
-
-[GitHub Repository](https://github.com/Fabius-Haselnuss/AMPTemplate)
