@@ -8,11 +8,11 @@ Bitte wähle deine Sprache.
 
 ---
 
-### 🇩🇪 Deutsch
+### DE · Deutsch
 
 [**Zur deutschen Dokumentation →**](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/Deutsch)
 
-### 🇬🇧 English
+### EN · English
 
 [**Go to English documentation →**](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki/English)
 
