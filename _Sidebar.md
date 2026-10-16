@@ -1,25 +1,24 @@
 
 ## Navigation
 
-### Home
-- [Language Selection](Home)
+[⌂ Home](Home)
 
 ---
 
-### DE · Deutsch
-- [Übersicht](Deutsch)
+### [DE · Deutsch](Deutsch)
 
 **Life is Feudal: Your Own**
-- [Installation und Einrichtung](Life-is-Feudal-Your-Own-DE)
-- [Datenbank einrichten](Life-is-Feudal-Datenbank-DE)
-- [Fehlerbehebung](Life-is-Feudal-Fehlerbehebung-DE)
+
+&nbsp;&nbsp; ↳ [Installation und Einrichtung](Life-is-Feudal-Your-Own-DE)  
+&nbsp;&nbsp; ↳ [Datenbank einrichten](Life-is-Feudal-Datenbank-DE)  
+&nbsp;&nbsp; ↳ [Fehlerbehebung](Life-is-Feudal-Fehlerbehebung-DE)
 
 ---
 
-### EN · English
-- [Overview](English)
+### [EN · English](English)
 
 **Life is Feudal: Your Own**
-- [Installation and Setup](Life-is-Feudal-Your-Own-EN)
-- [Database Setup](Life-is-Feudal-Database-EN)
-- [Troubleshooting](Life-is-Feudal-Troubleshooting-EN)
+
+&nbsp;&nbsp; ↳ [Installation and Setup](Life-is-Feudal-Your-Own-EN)  
+&nbsp;&nbsp; ↳ [Database Setup](Life-is-Feudal-Database-EN)  
+&nbsp;&nbsp; ↳ [Troubleshooting](Life-is-Feudal-Troubleshooting-EN)
