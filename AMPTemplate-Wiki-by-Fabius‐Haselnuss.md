@@ -1,5 +1,5 @@
 
-# AMPTemplate Wiki
+# AMPTemplate Wiki by Fabius-Haselnuss
 
 Welcome! · Willkommen!
 
