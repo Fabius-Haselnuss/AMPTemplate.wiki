@@ -1,4 +1,3 @@
----
 
 **AMPTemplate Wiki** | Made with ❤️ by [Fabius-Haselnuss](https://github.com/Fabius-Haselnuss)
 
