@@ -5,6 +5,6 @@
 🇩🇪 Unabhängiges Community-Projekt für CubeCoders AMP.  
 🇬🇧 Independent community project for CubeCoders AMP.
 
-[GitHub Repository](https://github.com/Fabius-Haselnuss/AMPTemplate) · [Wiki Home](https://chatgpt.com/c/Home)
+[GitHub Repository](https://github.com/Fabius-Haselnuss/AMPTemplate) · [Wiki Home](https://github.com/Fabius-Haselnuss/AMPTemplate/wiki)
 
 © 2026 Fabius-Haselnuss
